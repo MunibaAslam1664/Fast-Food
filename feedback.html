@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - Foodie Palace</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <img src="images/logo.png" alt="Logo">
+            <h2>Foodie Palace</h2>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Place Order</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="feedback.html" class="active">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <!-- Feedback Section -->
+    <section class="feedback-section">
+
+        <div class="feedback-box">
+
+            <h1>Customer Feedback</h1>
+            <p>We would love to hear your opinion.</p>
+
+            <form id="feedbackForm">
+
+                <input type="text"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       placeholder="Your Email"
+                       required>
+
+                <select required>
+                    <option value="">Rate Us</option>
+                    <option>⭐⭐⭐⭐⭐ Excellent</option>
+                    <option>⭐⭐⭐⭐ Very Good</option>
+                    <option>⭐⭐⭐ Good</option>
+                    <option>⭐⭐ Average</option>
+                    <option>⭐ Poor</option>
+                </select>
+
+                <textarea
+                    rows="5"
+                    placeholder="Write your feedback..."
+                    required></textarea>
+
+                <button type="button"
+                        onclick="submitFeedback()">
+                    Submit Feedback
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Success Popup -->
+    <div class="popup" id="feedbackPopup">
+
+        <div class="popup-box">
+
+            <h2>🎉 Thank You!</h2>
+
+            <p>
+                Your feedback has been submitted successfully.
+            </p>
+
+            <button onclick="closeFeedbackPopup()">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

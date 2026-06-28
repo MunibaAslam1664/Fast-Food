@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - Foodie Palace</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="images/logo.png" alt="">
+        <h2>Foodie Palace</h2>
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html" class="active">Place Order</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+</nav>
+
+<section class="order-section">
+
+    <div class="order-box">
+
+        <h1>Place Your Order</h1>
+
+        <form>
+
+            <input type="text"
+                   placeholder="Customer Name"
+                   required>
+
+            <input type="tel"
+                   placeholder="Phone Number"
+                   required>
+
+            <textarea
+                placeholder="Delivery Address"
+                rows="4"
+                required></textarea>
+
+            <!-- Food Item -->
+            <select id="itemPrice" onchange="updatePrice()">
+                <option value="0">Select Item</option>
+                <option value="550">Zinger Burger - Rs.550</option>
+                <option value="650">Beef Burger - Rs.650</option>
+                <option value="1200">Fajita Pizza - Rs.1200</option>
+                <option value="300">Fresh Juice - Rs.300</option>
+                <option value="450">Club Sandwich - Rs.450</option>
+                <option value="350">Chocolate Cake - Rs.350</option>
+            </select>
+
+            <input type="number"
+                   id="quantity"
+                   placeholder="Quantity"
+                   min="1">
+
+            <button type="button"
+                    onclick="calculateBill()">
+                Calculate Bill
+            </button>
+
+            <input type="text"
+                   id="totalBill"
+                   placeholder="Total Bill"
+                   readonly>
+
+            <input type="number"
+                   id="cash"
+                   placeholder="Cash Received">
+
+            <button type="button"
+                    onclick="calculateRemaining()">
+                Calculate Remaining
+            </button>
+
+            <input type="text"
+                   id="remaining"
+                   placeholder="Remaining Amount"
+                   readonly>
+
+            <button type="button"
+                    onclick="placeOrderSuccess()">
+                Place Order
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

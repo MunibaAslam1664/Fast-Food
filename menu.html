@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Foodie Palace</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">
+        <img src="images/logo.png" alt="">
+        <h2>Foodie Palace</h2>
+    </div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="order.html">Place Order</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+</nav>
+
+<section class="menu-section">
+
+    <h1>Our Delicious Menu</h1>
+
+    <div class="menu-grid">
+
+        <!-- Burgers -->
+        <div class="menu-card">
+            <img src="images/burger.jpg" alt="">
+            <h2>Burgers</h2>
+            <button onclick="toggleMenu('burgerMenu')">
+                View Items
+            </button>
+
+            <div class="food-list" id="burgerMenu">
+                <p>🍔 Zinger Burger - Rs.550</p>
+                <p>🍔 Beef Burger - Rs.650</p>
+                <p>🍔 Chicken Burger - Rs.500</p>
+
+                <a href="order.html">
+                    <button>Place Order</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Pizza -->
+        <div class="menu-card">
+            <img src="images/pizza.jpg" alt="">
+            <h2>Pizza</h2>
+            <button onclick="toggleMenu('pizzaMenu')">
+                View Items
+            </button>
+
+            <div class="food-list" id="pizzaMenu">
+                <p>🍕 Fajita Pizza - Rs.1200</p>
+                <p>🍕 Chicken Tikka - Rs.1350</p>
+                <p>🍕 Supreme Pizza - Rs.1500</p>
+
+                <a href="order.html">
+                    <button>Place Order</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Sandwich -->
+        <div class="menu-card">
+            <img src="images/sandwich.jpg" alt="">
+            <h2>Sandwiches</h2>
+            <button onclick="toggleMenu('sandwichMenu')">
+                View Items
+            </button>
+
+            <div class="food-list" id="sandwichMenu">
+                <p>🥪 Club Sandwich - Rs.450</p>
+                <p>🥪 Chicken Sandwich - Rs.500</p>
+                <p>🥪 Grill Sandwich - Rs.550</p>
+
+                <a href="order.html">
+                    <button>Place Order</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Fries -->
+        <div class="menu-card">
+            <img src="images/fries.jpg" alt="">
+            <h2>Fries</h2>
+            <button onclick="toggleMenu('friesMenu')">
+                View Items
+            </button>
+
+            <div class="food-list" id="friesMenu">
+                <p>🍟 Regular Fries - Rs.250</p>
+                <p>🍟 Masala Fries - Rs.300</p>
+                <p>🍟 Loaded Fries - Rs.450</p>
+
+                <a href="order.html">
+                    <button>Place Order</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-card">
+            <img src="images/drink.jpg" alt="">
+            <h2>Drinks</h2>
+            <button onclick="toggleMenu('drinkMenu')">
+                View Items
+            </button>
+
+            <div class="food-list" id="drinkMenu">
+                <p>🥤 Pepsi - Rs.120</p>
+                <p>🥤 7UP - Rs.120</p>
+                <p>🥤 Fresh Juice - Rs.300</p>
+
+                <a href="order.html">
+                    <button>Place Order</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card">
+            <img src="images/dessert.jpg" alt="">
+            <h2>Desserts</h2>
+            <button onclick="toggleMenu('dessertMenu')">
+                View Items
+            </button>
+
+            <div class="food-list" id="dessertMenu">
+                <p>🍰 Chocolate Cake - Rs.350</p>
+                <p>🍨 Ice Cream - Rs.250</p>
+                <p>🍮 Brownie - Rs.300</p>
+
+                <a href="order.html">
+                    <button>Place Order</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

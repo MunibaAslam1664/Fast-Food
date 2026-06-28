@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Palace</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <img src="images/logo.png" alt="">
+            <h2>Foodie Palace</h2>
+        </div>
+
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Place Order</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+
+        <div class="nav-btns">
+            <button onclick="openSignup()">Sign Up</button>
+            <button onclick="openSignin()">Sign In</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Welcome To Foodie Palace</h1>
+
+            <p>
+                Delicious food, amazing taste and unforgettable experience.
+                Order your favorite fast food now.
+            </p>
+
+            <a href="menu.html">
+                <button class="order-btn">Order Now</button>
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hotel.png" alt="">
+        </div>
+
+    </section>
+
+    <!-- Sign Up Popup -->
+    <div class="popup" id="signupPopup">
+
+        <div class="popup-box">
+
+            <span class="close"
+                onclick="closeSignup()">&times;</span>
+
+            <h2>Create Account</h2>
+
+            <form>
+
+                <input type="text"
+                    placeholder="Full Name" required>
+
+                <input type="email"
+                    placeholder="Email" required>
+
+                <input type="password"
+                    placeholder="Password" required>
+
+                <input type="password"
+                    placeholder="Confirm Password" required>
+
+                <button type="button"
+                    onclick="signupSuccess()">
+                    Sign Up
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Sign In Popup -->
+    <div class="popup" id="signinPopup">
+
+        <div class="popup-box">
+
+            <span class="close"
+                onclick="closeSignin()">&times;</span>
+
+            <h2>Login</h2>
+
+            <form>
+
+                <input type="email"
+                    placeholder="Email" required>
+
+                <input type="password"
+                    placeholder="Password" required>
+
+                <button type="button"
+                    onclick="signinSuccess()">
+                    Sign In
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
